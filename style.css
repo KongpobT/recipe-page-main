@@ -1,0 +1,126 @@
+* {
+    box-sizing: border-box;
+}
+
+:root {
+    --space-5px: calc(5/16*1rem);
+    --space-8px: calc(8/16*1rem);
+    --space-12px: calc(12/16*1rem);
+    --space-24px: calc(24/16*1rem);
+    --space-36px: calc(36/16*1rem);
+    --spcae-40px: calc(40/16*1rem);
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Outfit", sans-serif;
+    font-weight: 400;
+    min-height: 100vh;
+    margin: 0;
+}
+
+h1, h2 {
+    font-family: "Young Serif", serif;
+    font-weight: 400;
+    letter-spacing: 0px;
+    margin: 0;
+}
+
+h1 {
+    font-size: var(--space-36px);
+    line-height: 100%;
+    color: hsl(24, 5%, 18%);
+}
+
+p, ul, ol {
+    font-family: "Outfit", serif;
+    font-size: 1rem;
+    line-height: 150%;
+    margin: 0;
+    color: hsl(30, 10%, 34%);
+}
+
+ul, ol {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-5px);
+}
+
+.title, .ingredients, .instructions, .nutrition {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-24px);
+}
+
+.preparation-time {
+    display: flex;
+    flex-direction: column;
+    padding: var(--space-24px);
+    gap: 1rem;
+    background-color: hsl(330, 100%, 98%);
+
+}
+
+.preparation-time h2 {
+    font-size: 1.25rem;
+    font-family: "Outfit", sans-serif;
+    font-weight: 600;
+}
+
+.preparation-time ul {
+    display: flex;
+    gap: var(--space-8px);
+    padding-left: var(--space-8px);
+}
+
+.preparation-time li {
+    padding-left: 1rem;
+}
+
+.preparation-time li::marker {
+    color: hsl(332, 51%, 32%);
+}
+
+img {
+    display: flex;
+    align-self: center;
+    max-width: 100%;
+}
+
+footer {
+    margin-top: 1rem;
+}
+
+.text-content {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 2rem 2rem;
+    background-color: hsl(0, 0%, 100%);
+}
+
+@media (min-width:48rem) {
+
+    body {
+        padding: 8rem 3rem;
+        background-color: hsl(30, 54%, 90%);
+        justify-content: center;
+        align-items: center;
+    }
+
+    .recipe-card {
+        display: flex;
+        flex-direction: column;
+        padding: 2.5rem 2.5rem;
+        gap: 2.5rem;
+        max-width: 616px;
+        border-radius: 1.5rem;
+        background-color: hsl(0, 0%, 100%);
+    }
+
+    .text-content {
+        padding: 0;
+    }
+}
