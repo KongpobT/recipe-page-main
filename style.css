@@ -173,3 +173,31 @@ tr:last-child td {
         border-radius: var(--space-12px);
     }
 }
+
+@media (min-width: 90rem) {
+    
+    body {
+        padding: 8rem 3rem;
+        background-color: hsl(30, 54%, 90%);
+        justify-content: center;
+        align-items: center;
+    }
+
+    .recipe-card {
+        display: flex;
+        flex-direction: column;
+        padding: 2.5rem 2.5rem;
+        gap: 2.5rem;
+        max-width: 46rem;
+        border-radius: 1.5rem;
+        background-color: hsl(0, 0%, 100%);
+    }
+
+    .text-content {
+        padding: 0;
+    }
+
+    img {
+        border-radius: var(--space-12px);
+    }
+}
